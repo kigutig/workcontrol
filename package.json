@@ -20,11 +20,11 @@
     "test:all": "npm run test:coverage && npm run test:e2e"
   },
   "dependencies": {
-    "@capacitor/android": "^8.4.2",
-    "@capacitor/camera": "^8.2.1",
-    "@capacitor/cli": "^8.4.2",
-    "@capacitor/core": "^8.4.2",
-    "@capacitor/local-notifications": "^8.2.1",
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/camera": "^8.2.6",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/local-notifications": "^8.3.1",
     "@hookform/resolvers": "^5.2.2",
     "@radix-ui/react-accordion": "^1.2.12",
     "@radix-ui/react-alert-dialog": "^1.1.15",
